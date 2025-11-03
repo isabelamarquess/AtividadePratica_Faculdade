@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página de Cadastro</title>
+    <link rel="stylesheet" href="css/cadastro.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="header-cadastro">
+        <h1>Cadastre-se para se tornar um voluntário e mudar a vida de vários gatinhos</h1>
+        
+    </header>
+
+    <div id="menu_secundario">
+        <nav>
+            <ul>
+                <li><a href="index.html#menu-principal">Sobre nós</a></li>
+                <li><a href="index.html#secao-contato">Contato</a></li>
+                <li><a href="projetos.html">Projetos sociais</a></li>
+                <li>Cadastro</li>
+            </ul>
+        </nav>
+    </div>
+
+
+    <main>
+        <form action="#" method="POST" class="form-voluntario">
+    <fieldset>
+        <legend>Informações Pessoais</legend>
+        
+        <label for="nome">Nome Completo:</label>
+        <input type="text" id="nome" name="nome" required>
+        
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" required>
+        
+        <label for="telefone">Telefone:</label>
+        <input type="tel" id="telefone" name="telefone" pattern="[0-9]{2} [0-9]{5}-[0-9]{4}" title="Formato: 99 99999-9999" required>
+        
+        <label for="nascimento">Data de Nascimento:</label>
+        <input type="date" id="nascimento" name="nascimento" required>
+
+        <label for="idade">Idade:</label>
+        <input type="number" id="idade" name="idade" min="18" max="120" required>
+    </fieldset>
+
+    <fieldset>
+        <legend>Áreas de Interesse</legend>
+        
+        <label for="area">Área de Atuação:</label>
+        <select id="area" name="area" required>
+            <option value="">Selecione uma opção</option>
+            <option value="cuidados">Cuidados Diretos (Alimentação, Limpeza)</option>
+            <option value="lt">Lar Temporário (LT)</option>
+            <option value="eventos">Ações e Eventos (Feiras, Arrecadações)</option>
+            <option value="habilidades">Habilidades Profissionais (Design, Mídia)</option>
+        </select>
+        
+        <label for="tempo">Disponibilidade Semanal (em horas):</label>
+        <input type="range" id="tempo" name="tempo" min="1" max="20" value="5" oninput="this.nextElementSibling.value = this.value">
+        <output>5</output>
+    </fieldset>
+
+    <fieldset>
+        <legend>Mensagem Adicional</legend>
+        <label for="mensagem">Conte-nos sobre sua motivação:</label>
+        <textarea id="mensagem" name="mensagem" rows="4"></textarea>
+    </fieldset>
+
+    <button type="submit" onclick="enviar()">Enviar</button>
+</form>
+</main>
+<footer>Desenvolvido por Isabela Marques - 2025</footer>    
+</body>
+</html>

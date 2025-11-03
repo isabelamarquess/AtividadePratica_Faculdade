@@ -1,0 +1,336 @@
+:root {
+    --cor-primaria: #004A77; 
+    --cor-secundaria: #3498DB; 
+    --cor-fundo: #F0F8FF; 
+    --cor-texto: #333333; 
+    --cor-destaque: #1A5276; 
+    --cor-fundo-header: #FFFFFF; 
+    --cor-sucesso: #27AE60; 
+    --cor-erro: #E74C3C;    
+    --fonte-principal: 'Arial', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--fonte-principal);
+    color: var(--cor-texto);
+    background-color: var(--cor-fundo);
+    line-height: 1.6;
+}
+
+
+header {
+    background-color: var(--cor-fundo-header);
+    padding: 3rem 1rem;
+    text-align: center;
+    border-bottom: 2px solid var(--cor-secundaria);
+}
+
+h1 {
+    color: var(--cor-primaria);
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+h2 {
+    color: var(--cor-destaque);
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+h3 {
+    padding: 0 1rem;
+    font-weight: 400;
+}
+
+#menu-nav {
+    background-color: var(--cor-destaque);
+    width: 15.0rem;
+    height: 100vh;
+    position: fixed; 
+    top: 0;
+    left: 0;
+    z-index: 999;
+    transform: translateX(-100%); 
+    transition: transform 0.3s ease-in-out;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.5);
+}
+
+#menu-nav.aberto {
+    transform: translateX(0);
+}
+
+#botao-menu {
+    position: fixed;
+    top: 1rem;
+    left: 1rem;
+    z-index: 1000;
+    cursor: pointer;
+    background-color: var(--cor-primaria);
+    color: var(--cor-fundo-header);
+    border: none;
+    border-radius: 5px;
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    font-weight: bold;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.2s; 
+}
+
+#botao-menu:hover {
+    background-color: var(--cor-destaque);
+}
+
+nav {
+    padding-top: 2rem;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    padding: 1rem 1.4rem;
+    font-size: 1.2rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+ul li a {
+    color: var(--cor-fundo); 
+    text-decoration: none;
+    display: block;
+    transition: color 0.2s;
+}
+
+ul li:hover {
+    background-color: var(--cor-secundaria);
+}
+
+main { 
+    padding: 2rem 1rem;
+    min-height: 40.0rem;
+    background-image: url('../assets/protruding-squares.svg');
+}
+
+main h3 {
+    color: var(--cor-primaria);
+    font-size: 1.8rem;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+p {
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+    padding: 0.4rem 0;
+}
+
+section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    justify-content: center;
+    margin-top: 2rem;
+}
+
+section h3 {
+    width: 100%;
+    text-align: center;
+    color: var(--cor-destaque);
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+img {
+    width: 100%;
+    max-width: 12rem;
+    height: 12rem;
+    object-fit: cover;
+    border: 0.5rem solid var(--cor-primaria);
+    border-radius: 8px;
+    transition: transform 0.3s;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+
+.secao-voluntariado {
+    margin-top: 3rem;
+    padding: 2rem 0;
+    text-align: center;
+}
+
+.secao-voluntariado h2 {
+    font-size: 2rem;
+    color: var(--cor-primaria);
+    margin-bottom: 0.5rem;
+}
+
+.secao-voluntariado p {
+    max-width: 800px;
+    margin: 0 auto 2rem;
+    font-size: 1.1rem;
+}
+
+.tabela-voluntariado {
+    width: 95%; 
+    max-width: 1000px;
+    margin: 2rem auto;
+    border-collapse: collapse; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.tabela-voluntariado thead tr {
+    background-color: var(--cor-primaria);
+    color: var(--cor-fundo-header); 
+}
+
+.tabela-voluntariado th {
+    padding: 1rem;
+    font-size: 1.1rem;
+    text-align: left;
+}
+
+.tabela-voluntariado td {
+    padding: 1rem;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.tabela-voluntariado tbody tr:nth-child(even) {
+    background-color: var(--cor-fundo); 
+}
+
+.tabela-voluntariado tbody tr:hover {
+    background-color: #e0f2f7; 
+    cursor: default;
+}
+
+.btn-voluntario {
+    display: block; 
+    width: 50%;
+    max-width: 200px;
+    max-height: 100px;
+    margin: 4rem auto 4rem auto;
+    background-color: var(--cor-secundaria);
+    color: var(--cor-fundo-header);
+    border: none;
+    border-radius: 50px;
+    padding: 1rem 2rem;
+    font-size: 1.0rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 74, 119, 0.4);
+    transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+.btn-voluntario:hover {
+    background-color: var(--cor-sucesso); 
+    box-shadow: 0 6px 15px rgba(0, 74, 119, 0.5);
+}
+
+.btn-voluntario:active {
+    transform: translateY(2px);
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: var(--cor-primaria);
+    color: var(--cor-fundo-header);
+    font-size: 0.9rem;
+}
+
+@media (max-width: 1200px) {
+    header, main {
+        max-width: 90%;
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 768px) {
+    section {
+        gap: 1rem;
+    }
+    img {
+        max-width: 10rem;
+        height: 10rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .tabela-voluntariado, 
+    .tabela-voluntariado thead, 
+    .tabela-voluntariado tbody, 
+    .tabela-voluntariado th, 
+    .tabela-voluntariado td, 
+    .tabela-voluntariado tr {
+        display: block; 
+    }
+
+    .tabela-voluntariado thead {
+        display: none;
+    }
+
+    .tabela-voluntariado tr {
+        margin-bottom: 1rem;
+        border: 1px solid var(--cor-secundaria);
+        border-radius: 5px;
+    }
+
+    .tabela-voluntariado td {
+        text-align: right;
+        padding-left: 50%; 
+        position: relative;
+        border: none;
+        border-bottom: 1px dashed #eee;
+        font-size: 1rem;
+    }
+
+    .tabela-voluntariado td::before {
+        content: attr(data-label);
+        position: absolute;
+        left: 0;
+        width: 45%;
+        padding-left: 10px;
+        font-weight: bold;
+        text-align: left;
+        color: var(--cor-destaque);
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 2rem;
+    }
+    h2 {
+        font-size: 1.2rem;
+    }
+    main h3 {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 320px) {
+    h1 {
+        font-size: 1.8rem;
+    }
+    #botao-menu {
+        padding: 0.4rem 0.8rem;
+        font-size: 0.9rem;
+    }
+    img {
+        max-width: 90%;
+        height: 90%;
+    }
+}
