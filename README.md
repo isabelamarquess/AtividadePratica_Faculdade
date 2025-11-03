@@ -1,4 +1,4 @@
- # 🐾 ONG - Instituto de Proteção aos Gatinhos (Single Page Application)
+ # 🐾 ONG - Instituto de Proteção aos Gatinhos 
 
 Página dedicada integralmente à proteção e ao bem-estar dos gatinhos, atuando de forma ativa no combate aos maus-tratos e ao abandono.
 
